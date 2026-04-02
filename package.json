@@ -1,0 +1,13 @@
+{
+  "name": "T251E_Assignment_Luong_Tuan_Hung",
+  "version": "1.0.0",
+  "description": "",
+  "main": "backend/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
